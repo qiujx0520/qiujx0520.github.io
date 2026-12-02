@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Junxiang Qiu | USTC</title>
+  <meta name="description" content="Junxiang Qiu is a Ph.D. student at USTC working on efficient large language models, generative models, and training architectures for embodied intelligence foundation models.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Junxiang Qiu | USTC">
+  <meta property="og:description" content="Efficient large language models and generative models.">
+  <meta property="og:url" content="https://qiujx0520.github.io/">
+  <meta property="og:image" content="https://qiujx0520.github.io/assets/portrait.jpg">
+  <link rel="canonical" href="https://qiujx0520.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="site-title" href="#about-me">Homepage</a>
+      <div class="nav-links">
+        <a href="#about-me">About Me</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#honors">Honors</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Profile and contact information">
+      <img class="portrait" src="assets/portrait.jpg" alt="Junxiang Qiu" width="180" height="180" fetchpriority="high">
+      <h1>Junxiang Qiu</h1>
+      <p class="profile-role">Ph.D. Student</p>
+      <p class="affiliation">University of Science and <br>Technology of China</p>
+      <p class="profile-description">Efficient LLMs &amp; <br>Generative Models</p>
+      <ul class="profile-links">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <span>Hefei, China</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          <a href="mailto:qiujx@mail.ustc.edu.cn">Email</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-6 10 6-10 6L2 9Zm4 3v6c4 3 8 3 12 0v-6M22 9v8"/></svg>
+          <a href="https://scholar.google.com/citations?user=TG_I8NAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 20"/></svg>
+          <a href="https://github.com/qiujx0520" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </li>
+      </ul>
+    </aside>
+
+    <main id="main-content">
+      <section id="about-me" class="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p>Hi! I am <strong>Junxiang Qiu</strong>, a Ph.D. student in the Lab of Data Science (LDS) at the <a href="https://en.ustc.edu.cn/" target="_blank" rel="noopener noreferrer">University of Science and Technology of China (USTC)</a>. I work with Prof. Xinting Hu, Prof. Xiangnan He and Dr. Shuo Wang.</p>
+        <p>My research focuses on <strong>efficient large language models and generative models</strong>. I am particularly interested in mixture-of-experts (MoE), sparse attention for LLM pretraining, and inference acceleration for diffusion transformers (DiTs) and WAMs. I am going to explore the training architecture design of foundation models for embodied intelligence.</p>
+        <!-- <p>I am currently a <strong>Talent Program Algorithm Intern at ZYT</strong>, focusing on <strong>training architecture design for embodied intelligence foundation models</strong>. Previously, I was an Algorithm Intern at <strong>Huawei Xiaoyi</strong> from July 2025 to December 2026.</p> -->
+        <p class="contact-note">Feel free to reach out at qiujx AT mail.ustc.edu.cn.</p>
+      </section>
+
+      <section id="news" aria-labelledby="news-heading">
+        <h2 id="news-heading">News</h2>
+        <ul class="news-list">
+          <li><time datetime="2026-11">Nov 2026</time><span>One co-first-author paper, <strong>BeCARE</strong>, was accepted to <strong>AAAI 2027</strong>.</span></li>
+          <li><time datetime="2026-09">Sep 2026</time><span>One first-author paper, <strong>PHSA</strong>, was accepted to <strong>NeurIPS 2026</strong>.</span></li>
+          <li><time datetime="2025-07">Jul 2025</time><span>One first-author paper, <strong>EOC</strong>, was accepted to <strong>ACM MM 2025</strong>.</span></li>
+          <li><time datetime="2025-06">Jun 2025</time><span>One first-author paper, <strong>GOC</strong>, was accepted to <strong>ICCV 2025</strong>.</span></li>
+          <li><time datetime="2025-01">Jan 2025</time><span>One first-author paper, <strong>MGCT</strong>, was accepted to <strong>NAACL 2025</strong>.</span></li>
+        </ul>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <article class="publication">
+          <h3>BeCARE: Budgeted Cache Refresh for Diffusion Transformer Acceleration</h3>
+          <p class="authors">Yuhang Zhang, <strong>Junxiang Qiu</strong>, Huixia Ben, Zhenhua Tang, Lin Liu, Shuo Wang, and Yanbin Hao</p>
+          <p class="venue"><span class="venue-label">AAAI 2027</span> AAAI Conference on Artificial Intelligence · Co-first author</p>
+          <p class="paper-summary">A training-free cache-refresh policy combines trajectory-drift estimation with soft-budget control to adapt DiT inference to a target compute budget.</p>
+        </article>
+
+        <article class="publication">
+          <h3>Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models</h3>
+          <p class="authors"><strong>Junxiang Qiu</strong>, Shuo Wang, Zhengsu Chen, Hengheng Zhang, Jinda Lu, Changcheng Li, Xinting Hu, and Qi Tian</p>
+          <p class="venue"><span class="venue-label">NeurIPS 2026</span> Conference on Neural Information Processing Systems</p>
+          <p class="paper-summary">Punctuation-aware semantic boundaries and a hybrid attention mechanism for efficient LLM training and inference at extreme sparsity.</p>
+        </article>
+
+        <article class="publication">
+          <h3>Accelerating Diffusion Transformer via Gradient-Optimized Cache</h3>
+          <p class="authors"><strong>Junxiang Qiu</strong>, Lin Liu, Shuo Wang, Jinda Lu, Kezhou Chen, and Yanbin Hao</p>
+          <p class="venue"><span class="venue-label">ICCV 2025</span> IEEE/CVF International Conference on Computer Vision</p>
+          <p class="paper-summary">Gradient-based cache correction and an optimized caching policy reduce error accumulation during diffusion transformer inference.</p>
+        </article>
+
+        <article class="publication">
+          <h3>Accelerating Diffusion Transformer via Error-Optimized Cache</h3>
+          <p class="authors"><strong>Junxiang Qiu</strong>, Shuo Wang, Jinda Lu, Lin Liu, Houcheng Jiang, Xingyu Zhu, and Yanbin Hao</p>
+          <p class="venue"><span class="venue-label">ACM MM 2025</span> ACM International Conference on Multimedia</p>
+          <p class="paper-summary">Error-aware cache correction uses information from a small number of sampling trajectories to improve the quality and efficiency of DiT inference.</p>
+        </article>
+
+        <article class="publication">
+          <h3>Multimodal Generation with Consistency Transferring</h3>
+          <p class="authors"><strong>Junxiang Qiu</strong>, Jinda Lu, and Shuo Wang</p>
+          <p class="venue"><span class="venue-label">NAACL 2025</span> Conference of the North American Chapter of the Association for Computational Linguistics</p>
+          <p class="paper-summary">Consistency transfer improves single-step audio-visual generation, with a multi-step training strategy for more efficient optimization.</p>
+        </article>
+      </section>
+
+      <section id="manuscripts" aria-labelledby="manuscripts-heading">
+        <h2 id="manuscripts-heading">Manuscripts</h2>
+        <article class="publication">
+          <h3>CH-Cache: Horizon-Aware Chebyshev-Hermite Feature Fusion for Training-Free Diffusion Acceleration</h3>
+          <p class="authors">Hongzhe Wu, <strong>Junxiang Qiu</strong>, Shuo Wang, Lin Liu, Zhenhua Tang, Hui Ma, and Yanbin Hao</p>
+          <p class="venue"><span class="venue-label">Under review</span> Preprint · Co-first author</p>
+          <p class="paper-summary">Horizon-aware fusion of Chebyshev and Hermite feature forecasts combines online reliability feedback with budget-preserving cache refresh for training-free diffusion acceleration.</p>
+        </article>
+
+        <article class="publication">
+          <h3>HERO-MoE: Historical Expert Routing with Scale-Preserving Fusion</h3>
+          <p class="authors"><strong>Junxiang Qiu</strong>, Zhengsu Chen, Xinting Hu, Shuo Wang, Hengheng Zhang, Shaofeng Zhang, Changcheng Li, Boyu Shi, and Qi Tian</p>
+          <p class="venue"><span class="venue-label">Under review</span> First author</p>
+          <p class="paper-summary">Historical expert-routing distributions provide cross-layer priors for MoE models, with scale-preserving fusion and little additional computation.</p>
+        </article>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="entry">
+          <div class="entry-header"><h3>University of Science and Technology of China</h3><span class="entry-date">Sep 2024 – Present</span></div>
+          <p>Ph.D. Student in Intelligent Science and Technology</p>
+          <p class="entry-detail">Integrated master's and Ph.D. program · Expected graduation: 2029.6</p>
+        </div>
+        <div class="entry">
+          <div class="entry-header"><h3>Northeastern University</h3><span class="entry-date">Sep 2020 – Jul 2024</span></div>
+          <p>Bachelor's Degree in Software Engineering</p>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <div class="entry">
+          <div class="entry-header"><h3>Zhuoyu Technology</h3><span class="entry-date">Dec 2026 – Present</span></div>
+          <p>Talent Program Algorithm Intern</p>
+          <p class="entry-detail">Advisor: Dr. Zichao Guo</p>
+          <p class="entry-detail">Training architecture design for embodied intelligence foundation models.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-header"><h3>Huawei Xiaoyi</h3><span class="entry-date">Jul 2025 – Dec 2026</span></div>
+          <p>Algorithm Intern</p>
+          <p class="entry-detail">Advisors: Dr. Zhengsu Chen and Prof. Qi Tian</p>
+          <p class="entry-detail">Sparse attention and mixture-of-experts architectures for LLM pretraining.</p>
+        </div>
+      </section>
+
+      <section id="honors" aria-labelledby="honors-heading">
+        <h2 id="honors-heading">Honors and Awards</h2>
+        <ul class="honors-list">
+          <li><strong>National Scholarship</strong>, 2020 and 2025</li>
+          <li><strong>USTC First-Class Academic Scholarship</strong>, 2024, 2025, and 2026</li>
+          <li><strong>Finalist</strong>, Mathematical Contest in Modeling (MCM)</li>
+        </ul>
+      </section>
+
+      <footer class="page-footer">
+        <span>© 2026 Junxiang Qiu</span>
+        <span>Last updated: December 2026</span>
+        <a href="#about-me">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
